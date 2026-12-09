@@ -5,7 +5,7 @@ desc: |-
   折叠进「第三方服务」：AI 服务、账号与社交、流媒体。
   使用前把下面 6 处 YOUR_GITHUB_USERNAME 换成你的 GitHub 用户名。
 category: tile
-icon: https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/stash-tiles/main/icon.png
+icon: https://raw.githubusercontent.com/vipbufeng/stash-tiles/main/icon.png
 
 tiles:
   - name: st-ip
@@ -64,20 +64,20 @@ tiles:
 
 script-providers:
   st-ip:
-    url: https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/stash-tiles/main/tile.js
+    url: https://raw.githubusercontent.com/vipbufeng/stash-tiles/main/tile.js
     interval: 86400
   st-dns:
-    url: https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/stash-tiles/main/tile.js
+    url: https://raw.githubusercontent.com/vipbufeng/stash-tiles/main/tile.js
     interval: 86400
   st-browser:
-    url: https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/stash-tiles/main/tile.js
+    url: https://raw.githubusercontent.com/vipbufeng/stash-tiles/main/tile.js
     interval: 86400
   st-ai:
-    url: https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/stash-tiles/main/tile.js
+    url: https://raw.githubusercontent.com/vipbufeng/stash-tiles/main/tile.js
     interval: 86400
   st-social:
-    url: https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/stash-tiles/main/tile.js
+    url: https://raw.githubusercontent.com/vipbufeng/stash-tiles/main/tile.js
     interval: 86400
   st-media:
-    url: https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/stash-tiles/main/tile.js
+    url: https://raw.githubusercontent.com/vipbufeng/stash-tiles/main/tile.js
     interval: 86400
