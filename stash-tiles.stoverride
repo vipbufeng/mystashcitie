@@ -1,0 +1,83 @@
+name: 第三方服务检测
+desc: |-
+  出口 IP 画像与多源一致性、DNS/IPv6、AI 服务、Google/TikTok/Meta、流媒体检测。
+  首页显示：出口 IP、DNS 与 IPv6、浏览器级检测。
+  折叠进「第三方服务」：AI 服务、账号与社交、流媒体。
+  使用前把下面 6 处 YOUR_GITHUB_USERNAME 换成你的 GitHub 用户名。
+category: tile
+icon: https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/stash-tiles/main/icon.png
+
+tiles:
+  - name: st-ip
+    interval: 900
+    title: 出口 IP
+    content: 检测中…
+    icon: network
+    backgroundColor: '#37474F'
+    url: https://ipjudge.org/en/
+    argument: '{"name":"ip"}'
+
+  - name: st-dns
+    interval: 1800
+    title: DNS 与 IPv6
+    content: 检测中…
+    icon: lock.shield
+    backgroundColor: '#37474F'
+    url: https://dnsleaktest.com/
+    argument: '{"name":"dns"}'
+
+  - name: st-browser
+    interval: 86400
+    title: 浏览器级检测
+    content: WebRTC · 指纹 · 完整 IP 画像
+    icon: safari
+    backgroundColor: '#37474F'
+    url: https://www.browserscan.net/
+    argument: '{"name":"browser"}'
+
+  - name: st-ai
+    interval: 3600
+    collapsed: true
+    title: AI 服务
+    content: 检测中…
+    icon: sparkles
+    backgroundColor: '#37474F'
+    argument: '{"name":"ai"}'
+
+  - name: st-social
+    interval: 3600
+    collapsed: true
+    title: 账号与社交
+    content: 检测中…
+    icon: person.crop.circle.badge.checkmark
+    backgroundColor: '#37474F'
+    argument: '{"name":"social"}'
+
+  - name: st-media
+    interval: 3600
+    collapsed: true
+    title: 流媒体
+    content: 检测中…
+    icon: play.tv
+    backgroundColor: '#37474F'
+    argument: '{"name":"media"}'
+
+script-providers:
+  st-ip:
+    url: https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/stash-tiles/main/tile.js
+    interval: 86400
+  st-dns:
+    url: https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/stash-tiles/main/tile.js
+    interval: 86400
+  st-browser:
+    url: https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/stash-tiles/main/tile.js
+    interval: 86400
+  st-ai:
+    url: https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/stash-tiles/main/tile.js
+    interval: 86400
+  st-social:
+    url: https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/stash-tiles/main/tile.js
+    interval: 86400
+  st-media:
+    url: https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/stash-tiles/main/tile.js
+    interval: 86400
